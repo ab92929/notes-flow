@@ -1,0 +1,94 @@
+# Privacy Policy for NotesFlow
+------------------------------
+
+**Effective Date:** August 24, 2026  
+**Last Updated:** August 24, 2026  
+**Developer / Organization:** Sprinthon (Abdul Basit)  
+**Contact Email:** abasit.dev@gmail.com  
+**Website:** [https://sprinthon.com](https://sprinthon.com)
+
+---
+
+## 1. Executive Summary & Privacy Guarantee
+
+At **NotesFlow** ("we", "our", or "us"), we prioritize your privacy above all else. We firmly believe that your personal notes, checklists, ideas, and thoughts belong solely to you.
+
+**Our Core Privacy Guarantee:**
+- **Zero Remote Data Storage:** We do NOT collect, transmit, store, or process any of your personal data, notes, or checklists on external servers, cloud databases, or third-party platforms.
+- **100% On-Device Local Storage:** All notes, checklists, folders, colors, calendar entries, trash items, and app preferences created within NotesFlow are saved exclusively in your device's local private storage (via Android Room / SQLite Database).
+
+---
+
+## 2. Information Collection and Use
+
+### A. Personal Data & Note Content
+NotesFlow operates entirely offline as a client-side application. We do **not** collect:
+- Your name, email address, phone number, or contact information.
+- The titles, content, check items, dates, or metadata of any notes or checklists created within the app.
+- Location data, device identifiers (IMEI, MAC address, Advertising ID), or usage logs.
+
+### B. Analytical & Diagnostic Data
+NotesFlow contains **no third-party analytics SDKs**, advertising trackers, telemetry frameworks, or error logging services (such as Google Analytics, Firebase Analytics, Flurry, or Facebook Pixel). We do not track how often you open the app, which features you use, or how long you spend in the application.
+
+---
+
+## 3. Storage and Security of Your Data
+
+### A. Local Storage Architecture
+All application data—including notes, checklists, categories, folders, color schemes, and system settings—is saved inside Android’s sandboxed private application storage environment (`/data/data/com.sprinthon.notesflow/`).
+
+This sandboxed directory is isolated by the Android Operating System, meaning other installed applications on your device cannot access your NotesFlow data without root access or device-level security compromises.
+
+### B. Security Measures
+Because your data never leaves your device, protection of your data relies on Android's robust application isolation security model and your device’s security settings (e.g., PIN, password, fingerprint, or biometric lock).
+
+---
+
+## 4. User Control, Data Rights, and Deletion
+
+You have complete control over all data created within NotesFlow:
+
+- **Modifying or Deleting Data:** You can edit or permanently delete any note, checklist, folder, or trash item at any time directly within the application interface.
+- **Data Retention:** Data remains on your device for as long as the app is installed.
+- **Uninstalling the Application:** If you uninstall NotesFlow from your device, the Android Operating System will automatically and permanently purge all local data, database files, and preferences associated with the app. This operation cannot be undone unless you have manually created a system backup.
+
+---
+
+## 5. Device Permissions
+
+NotesFlow requests only standard system permissions necessary for core local functionality:
+
+- **Notifications (POST_NOTIFICATIONS):** Requested only to deliver local calendar or reminder alerts configured directly by you. Notifications are generated locally on your device without any cloud messaging service.
+- **Vibration:** Used to provide tactile feedback for interactive elements (such as checking off list items).
+
+No permissions are used to track your location, access contacts, read external media files, or monitor network activity.
+
+---
+
+## 6. Third-Party Services and Links
+
+NotesFlow does not integrate third-party advertising, cloud syncing, or external web services.
+
+The app may contain informational developer links (e.g., links to our website, GitHub, or social media handles on the Developer Info screen). Clicking these links will open your default web browser and navigate to the external platform, governed by the respective platform's privacy policy.
+
+---
+
+## 7. Children's Privacy (COPPA Compliance)
+
+NotesFlow is safe for users of all ages, including children under the age of 13. Because the application does not collect, store, or transmit any personal information whatsoever, it fully complies with the Children’s Online Privacy Protection Act (COPPA) and General Data Protection Regulation (GDPR).
+
+---
+
+## 8. Changes to This Privacy Policy
+
+We may update our Privacy Policy from time to time to reflect app updates or legal requirements. However, our fundamental commitment to **100% local storage and zero data collection** will never change. Any changes will be posted within the application and published on our official project documentation.
+
+---
+
+## 9. Contact Us
+
+If you have any questions, suggestions, or concerns regarding this Privacy Policy or NotesFlow, please feel free to contact us:
+
+- **Developer:** Abdul Basit / Sprinthon
+- **Email:** [abasit.dev@gmail.com](mailto:abasit.dev@gmail.com)
+- **Website:** [https://sprinthon.com](https://sprinthon.com)
